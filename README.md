@@ -11,6 +11,8 @@ My personal setup for the Codex CLI: global instructions plus the skills I use.
   The agent writes a JSON plan; `scripts/walkthrough.mjs` checks that every changed line is covered, renders the map page, and tracks progress, so a walk can stop and resume.
   Then the agent walks through each step in the terminal: it points out the key lines and decisions, and explains any line the user asks about.
   It can also map an existing codebase or area for a newcomer: flows, the places worth reading, conventions, and gotchas, pinned to one commit.
+- `skills/session-lessons` is my own skill for turning the questions and unfamiliar topics from an agent session into an HTML learning page.
+  It reads the current session, or a saved Claude Code or Codex transcript through `scripts/digest.py`, and teaches two to five topics from scratch with step-by-step diagrams and check-yourself questions.
 - `skills/vendor/mattpocock` holds skills vendored from Matt Pocock's repository, unchanged.
 - `skills/vendor/pstack` holds pstack's skills, vendored unchanged from the Claude Code and Codex port. They install as `pstack-<name>`.
 - `skills/local` holds my changed copies of vendored skills; `skills/local/README.md` says what changed and why.

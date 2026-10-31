@@ -16,6 +16,7 @@ code-walkthrough
 teach
 research
 wait-what
+session-lessons
 
 # Building, reviewing, and debugging (implement, code-review, and
 # resolving-merge-conflicts come from skills/local: they never commit)
